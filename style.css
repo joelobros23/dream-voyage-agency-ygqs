@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --color-primary-dark: #1F0A2A; /* Deep, mysterious purple */
+    --color-primary-light: #D9D2E9; /* Soft, ethereal lavender */
+    --color-accent-blue: #7FBBE6;  /* Dreamy sky blue */
+    --color-accent-pink: #E67FBE;  /* Gentle, inviting pink */
+    --color-text-on-dark: #FDFDFD;
+    --color-text-on-light: #2A2A2A;
+}
+
+/* Custom Scroll Behavior and Selection */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* Adjust if a fixed header is present */
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+::selection {
+    background-color: var(--color-accent-blue);
+    color: var(--color-text-on-dark);
+}
+
+/* Custom Gradient Text */
+.gradient-text {
+    background: linear-gradient(90deg, var(--color-accent-blue) 0%, var(--color-accent-pink) 50%, var(--color-primary-light) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Custom Button Style with subtle hover effect */
+.btn-dream {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+
+.btn-dream::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: all 0.6s ease;
+    z-index: -1;
+}
+
+.btn-dream:hover::before {
+    left: 100%;
+}
+
+.btn-dream:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(var(--color-accent-blue), 0.4);
+}
+
+/* Dreamscape Background Effect - for sections or hero */
+.dreamscape-bg {
+    position: relative;
+    overflow: hidden;
+}
+
+.dreamscape-bg::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    left: -30%;
+    width: 160%;
+    height: 160%;
+    background: radial-gradient(circle at center, rgba(var(--color-accent-blue), 0.15) 0%, rgba(var(--color-primary-dark), 0) 70%);
+    background-size: 200% 200%;
+    animation: subtleMovement 25s infinite alternate ease-in-out;
+    opacity: 0.7;
+    z-index: 0;
+    pointer-events: none; /* Ensure it doesn't block interactions */
+}
+
+/* Glassmorphism Effect */
+.glass-effect {
+    backdrop-filter: blur(15px) saturate(180%);
+    -webkit-backdrop-filter: blur(15px) saturate(180%);
+    background-color: rgba(255, 255, 255, 0.08); /* Slightly transparent white */
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 1rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* Keyframe Animations */
+@keyframes subtleMovement {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(15%, 15%) scale(1.05);
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+@keyframes fadeInScale {
+    0% {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glowingBorder {
+    0% {
+        border-color: rgba(var(--color-accent-blue), 0.5);
+        box-shadow: 0 0 5px rgba(var(--color-accent-blue), 0.3);
+    }
+    50% {
+        border-color: rgba(var(--color-accent-pink), 0.7);
+        box-shadow: 0 0 15px rgba(var(--color-accent-pink), 0.6);
+    }
+    100% {
+        border-color: rgba(var(--color-accent-blue), 0.5);
+        box-shadow: 0 0 5px rgba(var(--color-accent-blue), 0.3);
+    }
+}
+
+/* Utility classes for applying custom animations */
+.animate-fadeInScale {
+    animation: fadeInScale 0.8s ease-out forwards;
+}
+
+.animate-slideInUp {
+    animation: slideInUp 0.7s ease-out forwards;
+}
+
+.animate-glowingBorder {
+    animation: glowingBorder 3s infinite alternate ease-in-out;
+}
+
+/* Animation Delays */
+.animate-delay-100 { animation-delay: 0.1s; }
+.animate-delay-200 { animation-delay: 0.2s; }
+.animate-delay-300 { animation-delay: 0.3s; }
+.animate-delay-400 { animation-delay: 0.4s; }
+.animate-delay-500 { animation-delay: 0.5s; }
+
+/* Custom Scrollbar Styles (Webkit browsers) */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-primary-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-accent-blue);
+    border-radius: 5px;
+    border: 2px solid var(--color-primary-dark);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent-pink);
+}
