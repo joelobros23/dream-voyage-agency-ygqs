@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Dream - Dream Voyage Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans bg-gray-900 text-white">
+    <header class="bg-gray-800 p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold text-indigo-400">Dream Voyage Agency</a>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="index.html" class="text-lg hover:text-indigo-400 transition duration-300">Home</a></li>
+                    <li><a href="journeys.html" class="text-lg hover:text-indigo-400 transition duration-300">Journeys</a></li>
+                    <li><a href="booking.html" class="text-lg text-indigo-400 font-semibold border-b-2 border-indigo-400 pb-1">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto my-12 p-6 bg-gray-800 rounded-lg shadow-xl">
+        <section class="text-center mb-12">
+            <h1 class="text-5xl font-extrabold text-indigo-400 mb-4">Book Your Subconscious Getaway</h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">Ready to explore new realities? Fill out the form below to begin crafting your bespoke dream experience.</p>
+        </section>
+
+        <section class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative overflow-hidden rounded-lg shadow-2xl">
+                <img src="https://images.pexels.com/photos/10935446/pexels-photo-10935446.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Mystical dreamscape with glowing orb" class="w-full h-full object-cover transform hover:scale-105 transition duration-500 ease-in-out">
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-70"></div>
+                <div class="absolute bottom-6 left-6 text-white text-2xl font-semibold">Your journey awaits...</div>
+            </div>
+
+            <form class="space-y-6 p-8 bg-gray-900 rounded-lg shadow-inner border border-gray-700">
+                <div>
+                    <label for="name" class="block text-gray-300 text-sm font-bold mb-2">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" class="shadow appearance-none border border-gray-700 rounded w-full py-3 px-4 bg-gray-700 text-white leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required>
+                </div>
+                <div>
+                    <label for="email" class="block text-gray-300 text-sm font-bold mb-2">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="john.doe@example.com" class="shadow appearance-none border border-gray-700 rounded w-full py-3 px-4 bg-gray-700 text-white leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required>
+                </div>
+                <div>
+                    <label for="phone" class="block text-gray-300 text-sm font-bold mb-2">Phone Number (Optional)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" class="shadow appearance-none border border-gray-700 rounded w-full py-3 px-4 bg-gray-700 text-white leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                </div>
+                <div>
+                    <label for="dream_type" class="block text-gray-300 text-sm font-bold mb-2">Preferred Dream Experience</label>
+                    <select id="dream_type" name="dream_type" class="shadow appearance-none border border-gray-700 rounded w-full py-3 px-4 bg-gray-700 text-white leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                        <option value="lucid">Lucid Adventure</option>
+                        <option value="therapeutic">Therapeutic Journey</option>
+                        <option value="exploration">Reality Exploration</option>
+                        <option value="relaxation">Custom Dreamscape Relaxation</option>
+                        <option value="other">Other (Please specify)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="dream_details" class="block text-gray-300 text-sm font-bold mb-2">Describe Your Dream (What do you wish to experience?)</label>
+                    <textarea id="dream_details" name="dream_details" rows="5" placeholder="I wish to fly over ancient cities, encounter mythical creatures, or resolve a recurring dream scenario..." class="shadow appearance-none border border-gray-700 rounded w-full py-3 px-4 bg-gray-700 text-white leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required></textarea>
+                </div>
+                <div class="flex items-center">
+                    <input type="checkbox" id="newsletter" name="newsletter" class="form-checkbox h-5 w-5 text-indigo-600 bg-gray-700 border-gray-600 rounded focus:ring-indigo-500">
+                    <label for="newsletter" class="ml-2 text-gray-300 text-sm">Sign me up for Dream Voyage updates and offers.</label>
+                </div>
+                <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-full focus:outline-none focus:shadow-outline transition duration-300 ease-in-out transform hover:scale-105 w-full text-lg">Submit Your Dream Request</button>
+            </form>
+        </section>
+
+        <section class="mt-20 text-center">
+            <h2 class="text-4xl font-bold text-indigo-400 mb-6">What Happens Next?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-gray-900 rounded-lg shadow-xl border border-gray-700">
+                    <img src="https://images.pexels.com/photos/5469325/pexels-photo-5469325.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Consultation image" class="h-48 w-full object-cover rounded-md mb-4 shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-2 text-indigo-300">1. Personal Consultation</h3>
+                    <p class="text-gray-400">Our dream architects will review your request and schedule a private consultation to understand your needs.</p>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-lg shadow-xl border border-gray-700">
+                    <img src="https://images.pexels.com/photos/6140542/pexels-photo-6140542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dream design image" class="h-48 w-full object-cover rounded-md mb-4 shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-2 text-indigo-300">2. Bespoke Dream Design</h3>
+                    <p class="text-gray-400">We meticulously craft a unique dream scenario tailored just for you, incorporating all your desires.</p>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-lg shadow-xl border border-gray-700">
+                    <img src="https://images.pexels.com/photos/4318981/pexels-photo-4318981.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Experience image" class="h-48 w-full object-cover rounded-md mb-4 shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-2 text-indigo-300">3. Embark on Your Voyage</h3>
+                    <p class="text-gray-400">Experience your custom dream, guided by our advanced techniques for a truly immersive journey.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 p-8 mt-12 text-center text-gray-400 shadow-inner">
+        <p>&copy; 2023 Dream Voyage Agency. All rights reserved. Crafting your perfect subconscious getaway.</p>
+        <div class="mt-4 flex justify-center space-x-6">
+            <a href="#" class="hover:text-indigo-400 transition duration-300">Privacy Policy</a>
+            <a href="#" class="hover:text-indigo-400 transition duration-300">Terms of Service</a>
+            <a href="#" class="hover:text-indigo-400 transition duration-300">Contact Us</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
