@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Voyage Agency - Home</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased text-gray-100 bg-gray-900">
+
+    <header class="bg-gray-800 p-4 shadow-md">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-indigo-400 hover:text-indigo-300 transition duration-300">Dream Voyage Agency</a>
+            <ul class="flex space-x-6">
+                <li><a href="index.html" class="text-lg text-gray-300 hover:text-indigo-400 transition duration-300">Home</a></li>
+                <li><a href="journeys.html" class="text-lg text-gray-300 hover:text-indigo-400 transition duration-300">Our Journeys</a></li>
+                <li><a href="booking.html" class="text-lg text-gray-300 hover:text-indigo-400 transition duration-300">Book Your Voyage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-screen bg-cover bg-center" style="background-image: url('https://images.pexels.com/photos/6140542/pexels-photo-6140542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="container mx-auto flex items-center justify-center h-full text-center relative z-10 p-4">
+                <div class="max-w-3xl">
+                    <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6 text-white drop-shadow-lg">Unlock Your Subconscious Realm</h1>
+                    <p class="text-xl md:text-2xl text-gray-200 mb-8 drop-shadow-md">Dream Voyage Agency offers bespoke, curated dream experiences. From lucid adventures to therapeutic nocturnal journeys, we craft your perfect subconscious getaway.</p>
+                    <a href="booking.html" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-8 rounded-full text-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">Start Your Dream Voyage</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us / Services Overview Section -->
+        <section class="py-20 bg-gray-900">
+            <div class="container mx-auto text-center p-4">
+                <h2 class="text-4xl font-bold text-indigo-400 mb-12">Your Journey Beyond Reality</h2>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <!-- Feature 1: Lucid Adventures -->
+                    <div class="bg-gray-800 rounded-lg shadow-xl p-8 transform hover:scale-105 transition duration-300 flex flex-col items-center">
+                        <img src="https://images.pexels.com/photos/2222/dream-filter-infrared-surreal.jpg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Lucid Dreamscape" class="w-full h-48 object-cover rounded-md mb-6 shadow-md">
+                        <h3 class="text-2xl font-semibold text-white mb-4">Lucid Adventures</h3>
+                        <p class="text-gray-300 leading-relaxed">Take control of your dreams. Explore new realities, fly through cosmic landscapes, or create anything your mind desires in a fully conscious dream state.</p>
+                    </div>
+                    <!-- Feature 2: Therapeutic Journeys -->
+                    <div class="bg-gray-800 rounded-lg shadow-xl p-8 transform hover:scale-105 transition duration-300 flex flex-col items-center">
+                        <img src="https://images.pexels.com/photos/5469325/pexels-photo-5469325.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Therapeutic Dream Journey" class="w-full h-48 object-cover rounded-md mb-6 shadow-md">
+                        <h3 class="text-2xl font-semibold text-white mb-4">Therapeutic Voyages</h3>
+                        <p class="text-gray-300 leading-relaxed">Confront hidden fears, process emotions, or find inner peace in a safe, expertly guided nocturnal journey designed for healing and self-discovery.</p>
+                    </div>
+                    <!-- Feature 3: Custom Dreamscapes -->
+                    <div class="bg-gray-800 rounded-lg shadow-xl p-8 transform hover:scale-105 transition duration-300 flex flex-col items-center">
+                        <img src="https://images.pexels.com/photos/4318981/pexels-photo-4318981.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Custom Designed Dreamscape" class="w-full h-48 object-cover rounded-md mb-6 shadow-md">
+                        <h3 class="text-2xl font-semibold text-white mb-4">Custom Dreamscapes</h3>
+                        <p class="text-gray-300 leading-relaxed">Have a specific dream in mind? We'll meticulously craft a custom-designed dreamscape to fulfill your unique desires, from relaxing havens to thrilling escapades.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action for Journeys -->
+        <section class="py-20 bg-gray-800">
+            <div class="container mx-auto text-center p-4">
+                <h2 class="text-4xl font-bold text-white mb-6">Ready to Explore the Depths of Your Mind?</h2>
+                <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">Discover the full spectrum of experiences we offer, meticulously designed to transport you to unparalleled subconscious realities.</p>
+                <a href="journeys.html" class="bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-3 px-7 rounded-full text-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">View All Journeys</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 p-8 text-center text-gray-400 border-t border-gray-700">
+        <div class="container mx-auto">
+            <p>&copy; 2023 Dream Voyage Agency. All rights reserved. Your subconscious adventure awaits.</p>
+        </div>
+    </footer>
+
+    <!-- External Script -->
+    <script src="script.js"></script>
+</body>
+</html>
