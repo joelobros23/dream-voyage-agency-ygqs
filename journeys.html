@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Journeys - Dream Voyage Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-900 text-gray-100 antialiased">
+
+    <!-- Header -->
+    <header class="bg-gray-800 shadow-lg fixed w-full z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-3xl font-bold text-indigo-400 hover:text-indigo-300 transition duration-300">Dream Voyage</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-lg text-gray-200 hover:text-indigo-400 transition duration-300">Home</a>
+                <a href="journeys.html" class="text-lg text-indigo-400 font-semibold hover:text-indigo-300 transition duration-300">Journeys</a>
+                <a href="booking.html" class="text-lg text-gray-200 hover:text-indigo-400 transition duration-300">Book Now</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-gray-200 hover:text-indigo-400 focus:outline-none" aria-label="Open menu">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu Overlay -->
+        <div class="md:hidden hidden absolute top-0 left-0 w-full h-screen bg-gray-900 bg-opacity-95 z-40" id="mobile-menu">
+            <div class="flex flex-col items-center justify-center h-full space-y-8">
+                <button class="absolute top-6 right-6 text-gray-100 hover:text-indigo-400 focus:outline-none" aria-label="Close menu">
+                    <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+                <a href="index.html" class="text-4xl text-gray-100 hover:text-indigo-400 transition duration-300">Home</a>
+                <a href="journeys.html" class="text-4xl text-indigo-400 font-semibold hover:text-indigo-300 transition duration-300">Journeys</a>
+                <a href="booking.html" class="text-4xl text-gray-100 hover:text-indigo-400 transition duration-300">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-16">
+        <!-- Hero Section -->
+        <section class="relative bg-gradient-to-br from-indigo-900 to-purple-900 py-20 md:py-32 overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://images.pexels.com/photos/2222/dream-filter-infrared-surreal.jpg?auto=compress&cs=tinysrgb&h=650&w=940');"></div>
+            <div class="container mx-auto px-6 text-center relative z-10">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-6 animate-pulse">
+                    Our Dream Journeys
+                </h1>
+                <p class="text-xl md:text-2xl text-indigo-200 mb-10 max-w-3xl mx-auto">
+                    Explore a spectrum of curated dream experiences, from exhilarating lucid adventures to profoundly healing nocturnal journeys.
+                </p>
+                <a href="booking.html" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg transform hover:scale-105 transition duration-300">
+                    Craft Your Journey
+                </a>
+            </div>
+        </section>
+
+        <!-- Journey Categories -->
+        <section class="py-16 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-white mb-16">Discover Your Perfect Subconscious Getaway</h2>
+                
+                <!-- Category 1: Lucid Adventures -->
+                <div class="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-xl overflow-hidden mb-16 group">
+                    <div class="md:w-1/2">
+                        <img src="https://images.pexels.com/photos/6140542/pexels-photo-6140542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Lucid Dream Adventure" class="w-full h-80 object-cover group-hover:scale-105 transition duration-500 ease-in-out">
+                    </div>
+                    <div class="md:w-1/2 p-8 md:p-12">
+                        <h3 class="text-3xl font-bold text-indigo-400 mb-4">Lucid Adventures</h3>
+                        <p class="text-lg text-gray-300 mb-6">
+                            Take control of your dreamscape. Fly through cosmic realms, meet mythical creatures, or rewrite personal narratives. Our lucid adventures offer unparalleled freedom and exploration within your own mind.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-400 mb-6 space-y-2">
+                            <li>Explore fantastic realities</li>
+                            <li>Confront subconscious challenges</li>
+                            <li>Learn new skills in a risk-free environment</li>
+                        </ul>
+                        <a href="booking.html" class="inline-block bg-purple-600 hover:bg-purple-700 text-white font-semibold py-3 px-8 rounded-full transition duration-300">
+                            Design Your Lucid Dream
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category 2: Therapeutic Journeys -->
+                <div class="flex flex-col md:flex-row-reverse items-center bg-gray-800 rounded-lg shadow-xl overflow-hidden mb-16 group">
+                    <div class="md:w-1/2">
+                        <img src="https://images.pexels.com/photos/5469325/pexels-photo-5469325.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Therapeutic Dream Journey" class="w-full h-80 object-cover group-hover:scale-105 transition duration-500 ease-in-out">
+                    </div>
+                    <div class="md:w-1/2 p-8 md:p-12">
+                        <h3 class="text-3xl font-bold text-green-400 mb-4">Therapeutic Nocturnal Journeys</h3>
+                        <p class="text-lg text-gray-300 mb-6">
+                            Heal and rejuvenate through guided dream experiences. Address anxieties, process emotions, and find inner peace in custom-designed dreamscapes tailored for your well-being.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-400 mb-6 space-y-2">
+                            <li>Stress reduction and relaxation</li>
+                            <li>Processing past experiences</li>
+                            <li>Building emotional resilience</li>
+                        </ul>
+                        <a href="booking.html" class="inline-block bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-8 rounded-full transition duration-300">
+                            Begin Your Healing Dream
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category 3: Relaxation & Escape -->
+                <div class="flex flex-col md:flex-row items-center bg-gray-800 rounded-lg shadow-xl overflow-hidden mb-16 group">
+                    <div class="md:w-1/2">
+                        <img src="https://images.pexels.com/photos/4318981/pexels-photo-4318981.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Relaxation Dreamscape" class="w-full h-80 object-cover group-hover:scale-105 transition duration-500 ease-in-out">
+                    </div>
+                    <div class="md:w-1/2 p-8 md:p-12">
+                        <h3 class="text-3xl font-bold text-yellow-400 mb-4">Custom Relaxation Dreamscapes</h3>
+                        <p class="text-lg text-gray-300 mb-6">
+                            Escape to your ultimate paradise. Whether it's a serene beach, a lush forest, or a floating island in the clouds, we design a dream environment purely for your relaxation and enjoyment.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-400 mb-6 space-y-2">
+                            <li>Personalized tranquil settings</li>
+                            <li>Ultimate mental decompression</li>
+                            <li>Uninterrupted blissful sleep</li>
+                        </ul>
+                        <a href="booking.html" class="inline-block bg-yellow-600 hover:bg-yellow-700 text-white font-semibold py-3 px-8 rounded-full transition duration-300">
+                            Create Your Dream Escape
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category 4: Creative Exploration -->
+                <div class="flex flex-col md:flex-row-reverse items-center bg-gray-800 rounded-lg shadow-xl overflow-hidden group">
+                    <div class="md:w-1/2">
+                        <img src="https://images.pexels.com/photos/1477539/pexels-photo-1477539.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Creative Dream Exploration" class="w-full h-80 object-cover group-hover:scale-105 transition duration-500 ease-in-out">
+                    </div>
+                    <div class="md:w-1/2 p-8 md:p-12">
+                        <h3 class="text-3xl font-bold text-red-400 mb-4">Creative & Exploratory Dreams</h3>
+                        <p class="text-lg text-gray-300 mb-6">
+                            Unlock your subconscious potential. Engage in problem-solving, artistic creation, or deep introspection within a boundless dream environment designed to foster innovation and insight.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-400 mb-6 space-y-2">
+                            <li>Boost creativity and inspiration</li>
+                            <li>Uncover hidden ideas and solutions</li>
+                            <li>Deepen self-understanding</li>
+                        </ul>
+                        <a href="booking.html" class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-8 rounded-full transition duration-300">
+                            Ignite Your Imagination
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="bg-gradient-to-tr from-purple-800 to-indigo-800 py-20 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-8">Ready to Embark on Your Dream Voyage?</h2>
+                <p class="text-xl md:text-2xl text-indigo-200 mb-10 max-w-4xl mx-auto">
+                    Our expert dream architects are ready to craft a bespoke experience just for you. Contact us today to begin designing your perfect subconscious getaway.
+                </p>
+                <a href="booking.html" class="bg-white text-indigo-800 hover:bg-indigo-100 font-bold py-4 px-12 rounded-full text-xl shadow-lg transform hover:scale-105 transition duration-300">
+                    Book Your Dream Experience
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-12 text-gray-400">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 mb-8">
+                <a href="index.html" class="hover:text-indigo-400 transition duration-300">Home</a>
+                <a href="journeys.html" class="hover:text-indigo-400 transition duration-300">Journeys</a>
+                <a href="booking.html" class="hover:text-indigo-400 transition duration-300">Booking</a>
+                <a href="#" class="hover:text-indigo-400 transition duration-300">Privacy Policy</a>
+                <a href="#" class="hover:text-indigo-400 transition duration-300">Terms of Service</a>
+            </div>
+            <p class="text-sm">&copy; 2023 Dream Voyage Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
